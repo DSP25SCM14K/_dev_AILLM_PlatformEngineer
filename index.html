@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Kumar | AI/LLM Platform Engineering</title>
+  <meta name="description" content="Dev Kumar builds production AI/LLM platforms across RAG, GPU inference, Kubernetes, GitOps, observability, InfoSec, and FinOps.">
+  <meta name="theme-color" content="#04070c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="mesh-canvas" aria-hidden="true"></canvas>
+  <div class="shell">
+    <header class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span>
+          <strong>Dev Kumar</strong>
+          <small>AI/LLM Platform Engineering</small>
+        </span>
+      </a>
+      <nav>
+        <a href="#experience">Experience</a>
+        <a href="#platform">Platform</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-grid" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">RAG, GPU inference, Kubernetes, GitOps, observability, InfoSec, and FinOps</p>
+          <h1 id="hero-title">Production LLM platforms that move from prototype to trusted operation.</h1>
+          <p class="hero-lede">I build the infrastructure layer behind reliable AI products: ingestion pipelines, vector retrieval, GPU inference, tenant automation, deployment controls, security reviews, and the telemetry needed to operate under real SLAs.</p>
+          <div class="signal-line" aria-live="polite">
+            <span class="signal-dot"></span>
+            <span id="dynamic-signal">12M documents indexed through RAG ingestion workflows</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <img src="assets/llm-platform-hero.png" alt="Dark AI platform infrastructure with GPU clusters, vector stores, orchestration graph, telemetry, and deployment paths">
+          <div class="hero-stack" aria-label="Core AI platform capabilities">
+            <span>RAG</span>
+            <span>AKS/EKS</span>
+            <span>GPU</span>
+            <span>Terraform</span>
+            <span>ArgoCD</span>
+            <span>OpenTelemetry</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics reveal" aria-label="Selected platform impact metrics">
+        <article>
+          <strong data-count="12">0</strong>
+          <span>million documents scaled across RAG ingestion and retrieval paths</span>
+        </article>
+        <article>
+          <strong data-count="2.3">0</strong>
+          <span>tokens/sec per GPU improvement from batching, NIM, and autoscaling</span>
+        </article>
+        <article>
+          <strong data-count="45">0</strong>
+          <span>percent lower inference cost per 1K tokens through platform tuning</span>
+        </article>
+        <article>
+          <strong data-count="90">0</strong>
+          <span>percent faster environment spin-up with Terraform and GitOps</span>
+        </article>
+      </section>
+
+      <section class="craft section-grid reveal" aria-labelledby="craft-title">
+        <div>
+          <p class="eyebrow">Operating model</p>
+          <h2 id="craft-title">A platform is only real when teams can trust it at 2 a.m.</h2>
+        </div>
+        <div class="craft-copy">
+          <p>I like the part of AI engineering where models become dependable systems: clear tenant boundaries, repeatable infrastructure, security posture, runtime evidence, and cost curves that make sense after launch.</p>
+          <p>The work is most satisfying when a team can ship faster because the platform already answers the hard questions: how data gets embedded, how models scale, how failures surface, how changes deploy, and how clients know the system is ready.</p>
+        </div>
+      </section>
+
+      <section id="experience" class="section reveal" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">AI platform, SRE, and infrastructure leadership</h2>
+        </div>
+        <div class="timeline">
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Mar 2024 - Present</span>
+              <strong>Sprouts AI</strong>
+              <small>Senior AI Platform Engineer</small>
+            </div>
+            <ul>
+              <li>Architected end-to-end RAG infrastructure on AKS with pgvector and Pinecone, owning ingestion, chunking, and embedding workflows that scaled to 12M documents and cut retrieval p95 latency from 850ms to 180ms (~79% reduction).</li>
+              <li>Provisioned and tuned NVIDIA A100/H100 GPU clusters for LLM inference using Terraform and Helm, raising tokens/sec/GPU 2.3x and reducing inference cost per 1K tokens by 45% via batching, NIM deployment, and autoscaling policies.</li>
+              <li>Drove Infrastructure-as-Code adoption with Terraform + ArgoCD GitOps and CI/CD pipelines on GitHub Actions and Azure DevOps, taking environment spin-up from 4 hours to 25 minutes (~90% faster) across 8 client tenants.</li>
+              <li>Acted as player-coach for a 6-engineer pod and led client-facing design reviews; established observability standards with Datadog, OpenTelemetry, and OpenSearch, and led InfoSec reviews that achieved SOC 2 readiness in 11 weeks.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Jun 2022 - Feb 2024</span>
+              <strong>Resilience Inc</strong>
+              <small>Platform Engineer / SRE</small>
+            </div>
+            <ul>
+              <li>Designed production-grade Kubernetes (EKS/AKS) platform with Helm, RBAC, and container registry management hosting 40+ microservices and 12K req/sec at 99.95% uptime across multi-region deployments.</li>
+              <li>Built CI/CD pipelines on GitHub Actions and Azure DevOps with ArgoCD GitOps and Terraform IaC, shipping 30+ weekly deploys and cutting mean lead-time-to-production from 3 days to 6 hours (~92% reduction).</li>
+              <li>Led incident management and SLA-driven on-call across 4 squads, instrumenting Datadog, OpenTelemetry, and ELK; reduced MTTR from 47 min to 12 min and ran weekly post-mortems that closed 28 systemic action items.</li>
+              <li>Owned InfoSec reviews and security posture using Azure Key Vault, network policies, and image scanning; partnered directly with enterprise clients to deliver compliant infrastructure for 5 concurrent engagements.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Jul 2017 - May 2022</span>
+              <strong>Tata Steel</strong>
+              <small>Engineering Manager, Infrastructure &amp; Network</small>
+            </div>
+            <ul>
+              <li>Led a team of 15 engineers operating production infrastructure for 20K+ users; coordinated delivery across 6 concurrent projects and met every SLA target across a 5-year tenure.</li>
+              <li>Architected enterprise network security and InfoSec review processes (Palo Alto firewalls, OSPF/BGP, RBAC), hardening the perimeter and reducing security incidents 62% year-over-year.</li>
+              <li>Automated infrastructure provisioning and configuration with Python and Bash scripting, cutting routine ops toil by 35% and freeing the team for capacity planning and cost optimization (early FinOps).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="platform" class="section system-section reveal" aria-labelledby="platform-title">
+        <div class="section-heading">
+          <p class="eyebrow">Platform Diagram</p>
+          <h2 id="platform-title">From tenant data to governed inference</h2>
+        </div>
+        <div class="diagram-layout">
+          <div class="diagram-panel" aria-label="AI and LLM platform architecture diagram">
+            <svg viewBox="0 0 920 540" role="img" aria-labelledby="diagram-title diagram-desc">
+              <title id="diagram-title">AI/LLM production platform architecture</title>
+              <desc id="diagram-desc">Tenant data flows through ingestion, embeddings, vector stores, retrieval, inference, observability, GitOps, security, and cost controls.</desc>
+              <defs>
+                <linearGradient id="edge-gradient" x1="0%" x2="100%" y1="0%" y2="100%">
+                  <stop offset="0%" stop-color="#5ddcff"/>
+                  <stop offset="52%" stop-color="#5df2a3"/>
+                  <stop offset="100%" stop-color="#ffb24a"/>
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="4" result="blur"/>
+                  <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-track" d="M102 132 C220 72, 330 70, 450 132 S674 194, 818 132"/>
+              <path class="flow-track" d="M102 272 C230 202, 330 204, 450 272 S674 342, 818 272"/>
+              <path class="flow-track" d="M102 414 C230 476, 330 474, 450 416 S674 354, 818 416"/>
+
+              <g class="diagram-node" transform="translate(46 84)">
+                <rect width="184" height="98" rx="22"/>
+                <text x="24" y="39">Tenant Data</text>
+                <text x="24" y="67">docs, catalog, APIs</text>
+              </g>
+              <g class="diagram-node" transform="translate(360 84)">
+                <rect width="188" height="98" rx="22"/>
+                <text x="24" y="39">Ingestion</text>
+                <text x="24" y="67">chunk, embed, index</text>
+              </g>
+              <g class="diagram-node" transform="translate(684 84)">
+                <rect width="184" height="98" rx="22"/>
+                <text x="24" y="39">Vector Store</text>
+                <text x="24" y="67">pgvector, Pinecone</text>
+              </g>
+
+              <g class="diagram-node" transform="translate(46 224)">
+                <rect width="184" height="98" rx="22"/>
+                <text x="24" y="39">Retrieval API</text>
+                <text x="24" y="67">rank, cache, guard</text>
+              </g>
+              <g class="diagram-core" transform="translate(346 210)">
+                <rect width="218" height="126" rx="30"/>
+                <text x="28" y="50">LLM Gateway</text>
+                <text x="28" y="82">agents, tools, policy</text>
+              </g>
+              <g class="diagram-node" transform="translate(684 224)">
+                <rect width="184" height="98" rx="22"/>
+                <text x="24" y="39">GPU Inference</text>
+                <text x="24" y="67">batch, autoscale</text>
+              </g>
+
+              <g class="diagram-node" transform="translate(46 366)">
+                <rect width="184" height="98" rx="22"/>
+                <text x="24" y="39">GitOps</text>
+                <text x="24" y="67">Terraform, ArgoCD</text>
+              </g>
+              <g class="diagram-node" transform="translate(360 366)">
+                <rect width="188" height="98" rx="22"/>
+                <text x="24" y="39">Observability</text>
+                <text x="24" y="67">OTel, logs, SLOs</text>
+              </g>
+              <g class="diagram-node" transform="translate(684 366)">
+                <rect width="184" height="98" rx="22"/>
+                <text x="24" y="39">Controls</text>
+                <text x="24" y="67">security, FinOps</text>
+              </g>
+
+              <circle class="pulse one" cx="108" cy="132" r="7"/>
+              <circle class="pulse two" cx="456" cy="272" r="9"/>
+              <circle class="pulse three" cx="818" cy="416" r="7"/>
+            </svg>
+          </div>
+
+          <div class="system-notes">
+            <article>
+              <span>01</span>
+              <h3>Ship the platform, not just the model</h3>
+              <p>RAG quality depends on repeatable ingestion, chunking, embeddings, retrieval latency, and change control as much as model choice.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Keep inference economical</h3>
+              <p>GPU clusters need batching, autoscaling, utilization telemetry, and cost-per-token feedback loops to survive production volume.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Design for the review room</h3>
+              <p>Enterprise AI delivery needs RBAC, secrets, network policy, auditability, incident response, and client-facing architecture clarity.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected work with source and demos where available</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span>Agentic RAG</span>
+            <h3>AskMyStore</h3>
+            <p>Production agentic RAG system with LangGraph tool-calling, pgvector embeddings, and a chunking pipeline for a 50K+ product catalog.</p>
+            <div class="project-links">
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <span>AI Insights</span>
+            <h3>TradeSentinel</h3>
+            <p>Multi-agent LLM platform with vector-backed RAG, OpenTelemetry observability, Docker packaging, and CI/CD delivery.</p>
+            <div class="project-links">
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <span>Streaming</span>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Kafka-based streaming ingestion and analytics pipeline on Kubernetes with Terraform-style platform thinking and load-testing concerns.</p>
+            <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>AI + Search</span>
+            <h3>LangChain Chat with Search</h3>
+            <p>Search-augmented conversational system that demonstrates retrieval, prompt orchestration, and external tool grounding.</p>
+            <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Market Data</span>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>Low-level feed handler for multicast market data, packet decoding, and high-throughput order book-oriented processing.</p>
+            <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Systems</span>
+            <h3>EXPOS</h3>
+            <p>Experimental operating system work covering process, memory, and systems programming fundamentals.</p>
+            <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Kernel</span>
+            <h3>Character Device Driver</h3>
+            <p>C/Linux device driver work showing low-level debugging, kernel interfaces, and runtime behavior.</p>
+            <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Hardware</span>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Processor design project covering instruction execution, architecture tradeoffs, and hardware reasoning.</p>
+            <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>App</span>
+            <h3>STRANGERS</h3>
+            <p>Application implementation project with product-facing workflows and end-to-end repository structure.</p>
+            <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>iOS</span>
+            <h3>Pitch Perfect</h3>
+            <p>Swift, UIKit, AVFoundation, and AVAudioEngine iOS app for recording and voice modulation.</p>
+            <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>IEEE</span>
+            <h3>Movie Recommendation Systems Study</h3>
+            <p>Published comparative study of collaborative and content-based recommendation systems with source and certificate links.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section reveal" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Built for teams turning AI capability into dependable infrastructure.</h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a href="tel:+13125328223">+1-312-532-8223</a>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">github.com/devthedevil</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">leetcode.com/u/dev_kumar_dklv</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
